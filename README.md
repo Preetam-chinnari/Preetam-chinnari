@@ -2,15 +2,15 @@
 
 🎓 B.Tech Computer Science @ KL University  
 📊 Data Analytics & Computer Vision Enthusiast  
-💻 Passionate about building scalable and real-time data-driven systems  
+💻 Interested in building scalable and real-time data-driven systems  
 
 ---
 
 ## 🚀 About Me
-- 🔍 Skilled in Python, SQL, Power BI, and OpenCV  
-- 📊 Strong foundation in Data Analysis, Visualization, and KPI development  
-- 🤖 Developed a real-time Gender & Age Detection system using Computer Vision  
-- 🌐 Completed Full Stack Development Internship at Robocoupler Pvt. Ltd.  
+- Skilled in Python, SQL, Power BI, and OpenCV  
+- Strong foundation in Data Analysis, Visualization, and KPI development  
+- Developed a real-time Gender & Age Detection system using Computer Vision  
+- Full Stack Development Intern at Robocoupler Pvt. Ltd.  
 
 ---
 
@@ -25,17 +25,17 @@
 ## 📂 Projects
 
 ### 🔹 Gender & Age Detection (Computer Vision)
-- Developed a real-time facial analysis system using OpenCV  
-- Implemented face detection, preprocessing, feature extraction, and prediction pipeline  
+- Built a real-time facial analysis system using OpenCV  
+- Designed a pipeline for face detection, preprocessing, feature extraction, and prediction  
 - Optimized system performance for efficient real-time inference  
 
 ---
 
 ### 🔹 E-Commerce Sales & Customer Analytics Dashboard
-- Built an interactive Power BI dashboard to analyze sales, customer behavior, and order trends  
-- Developed key business KPIs, including revenue, average order value (AOV), retention rate, and cancellation rate  
-- Processed and transformed data using SQL and Excel for accurate analysis  
-- Delivered actionable insights to support data-driven decision making  
+- Developed an interactive Power BI dashboard to analyze sales performance, customer behavior, and order trends  
+- Created key business KPIs including revenue, average order value (AOV), retention rate, and cancellation rate  
+- Performed data cleaning and transformation using SQL and Excel  
+- Generated actionable insights to support business decision-making  
 
 ---
 
